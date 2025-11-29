@@ -1,0 +1,10 @@
+package program;
+
+public class AlphabetsAZ {
+    public static void main(String[] args) {
+        System.out.println("Alphabets from A to Z:");
+        for (char ch = 'A'; ch <= 'Z'; ch++) {
+            System.out.print(ch + " ");
+        }
+    }
+}
